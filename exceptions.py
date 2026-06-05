@@ -1,0 +1,2 @@
+class InvalidBillDataError(Exception):
+    pass
